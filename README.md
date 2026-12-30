@@ -4,6 +4,8 @@ TRACE는 노트북 렌탈의 **출고·수령·반납 세 시점**에 외관(흠
 
 이 레포는 팀이 정한 요구사항·설계·결정·운영 방법을 한곳에 모은 기록입니다. 10/31에 처음 쓰고 11/16에 지금 상태로 고쳤습니다.
 
+> 처음 이어받는 사람(또는 AI)은 [HANDOFF.md](HANDOFF.md)부터 읽으세요. 12/30 기준 상태·실행 방법·남은 일·규칙을 한 장에 모았습니다.
+
 ## 지금 상태 (11/16)
 
 - **서비스**: https://gakdo.site · [API 명세서](https://gakdo.github.io/docs/api/mvp.html) · [처음 보는 분을 위한 안내서](https://gakdo.github.io/docs/guide/) · [조직 소개](https://github.com/GAKDO)
